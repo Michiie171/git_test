@@ -1,3 +1,3 @@
 mkdir repo
-repos/
+cd repos/
 git@github.com:Michiie171/git_test.git
